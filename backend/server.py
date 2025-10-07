@@ -440,7 +440,12 @@ async def get_threat_of_week():
         threat_dict['active_until'] = threat_dict['active_until'].isoformat()
         
         await db.threat_of_week.insert_one(threat_dict)
-        current_threat = threat_dict
+        
+        # Retrieve the inserted document without _id
+        current_threat = await db.threat_of_week.find_one(
+            {"id": threat_dict["id"]},
+            {"_id": 0}
+        )
     
     return current_threat
 
