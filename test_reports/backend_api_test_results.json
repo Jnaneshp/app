@@ -1,0 +1,124 @@
+{
+  "test_summary": {
+    "total_tests": 19,
+    "passed_tests": 17,
+    "success_rate": 89.47368421052632,
+    "timestamp": "2025-10-07T19:12:09.103446"
+  },
+  "test_details": [
+    {
+      "test_name": "User Registration",
+      "success": true,
+      "details": "Status: 200, Response keys: ['id', 'email', 'username', 'total_points', 'level', 'badges', 'completed_modules', 'is_business_account', 'organization']",
+      "timestamp": "2025-10-07T19:12:05.087312"
+    },
+    {
+      "test_name": "User Login",
+      "success": true,
+      "details": "Status: 200, Response keys: ['access_token', 'token_type', 'user']",
+      "timestamp": "2025-10-07T19:12:05.576180"
+    },
+    {
+      "test_name": "Get User Profile",
+      "success": true,
+      "details": "Status: 200, Response keys: ['id', 'email', 'username', 'total_points', 'level', 'badges', 'completed_modules', 'is_business_account', 'organization']",
+      "timestamp": "2025-10-07T19:12:05.842774"
+    },
+    {
+      "test_name": "Get Dashboard Data",
+      "success": true,
+      "details": "Status: 200, Response keys: ['user', 'stats', 'recent_activity', 'available_badges']",
+      "timestamp": "2025-10-07T19:12:06.572944"
+    },
+    {
+      "test_name": "Dashboard Data Structure",
+      "success": true,
+      "details": "All required keys present",
+      "timestamp": "2025-10-07T19:12:06.573628"
+    },
+    {
+      "test_name": "Get Modules List",
+      "success": true,
+      "details": "Status: 200, Response keys: Non-dict response",
+      "timestamp": "2025-10-07T19:12:06.612544"
+    },
+    {
+      "test_name": "Modules Count",
+      "success": true,
+      "details": "Found 6 modules",
+      "timestamp": "2025-10-07T19:12:06.613147"
+    },
+    {
+      "test_name": "Module phishing_drill exists",
+      "success": true,
+      "details": "Module ID: phishing_drill",
+      "timestamp": "2025-10-07T19:12:06.613167"
+    },
+    {
+      "test_name": "Module mfa_gauntlet exists",
+      "success": true,
+      "details": "Module ID: mfa_gauntlet",
+      "timestamp": "2025-10-07T19:12:06.613173"
+    },
+    {
+      "test_name": "Module vishing_scenarios exists",
+      "success": true,
+      "details": "Module ID: vishing_scenarios",
+      "timestamp": "2025-10-07T19:12:06.613178"
+    },
+    {
+      "test_name": "Module smishing_detection exists",
+      "success": true,
+      "details": "Module ID: smishing_detection",
+      "timestamp": "2025-10-07T19:12:06.613182"
+    },
+    {
+      "test_name": "Module pharming_quiz exists",
+      "success": true,
+      "details": "Module ID: pharming_quiz",
+      "timestamp": "2025-10-07T19:12:06.613190"
+    },
+    {
+      "test_name": "Module bec_awareness exists",
+      "success": true,
+      "details": "Module ID: bec_awareness",
+      "timestamp": "2025-10-07T19:12:06.613194"
+    },
+    {
+      "test_name": "Submit Simulation Result",
+      "success": true,
+      "details": "Status: 200, Response keys: ['success', 'points_earned', 'total_points', 'level', 'feedback', 'new_badges']",
+      "timestamp": "2025-10-07T19:12:08.274271"
+    },
+    {
+      "test_name": "Simulation Response Structure",
+      "success": true,
+      "details": "All required keys present",
+      "timestamp": "2025-10-07T19:12:08.274914"
+    },
+    {
+      "test_name": "Get Threat of Week",
+      "success": false,
+      "details": "Expected 200, got 500. Response: Internal Server Error",
+      "timestamp": "2025-10-07T19:12:08.791308"
+    },
+    {
+      "test_name": "Get Leaderboard",
+      "success": true,
+      "details": "Status: 200, Response keys: ['leaderboard']",
+      "timestamp": "2025-10-07T19:12:09.056996"
+    },
+    {
+      "test_name": "Leaderboard Data",
+      "success": true,
+      "details": "Found 2 users in leaderboard",
+      "timestamp": "2025-10-07T19:12:09.057721"
+    },
+    {
+      "test_name": "Protected Route Without Token",
+      "success": false,
+      "details": "Expected 401, got 403. Response: {\"detail\":\"Not authenticated\"}",
+      "timestamp": "2025-10-07T19:12:09.102744"
+    }
+  ]
+}
